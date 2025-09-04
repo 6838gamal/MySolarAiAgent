@@ -1,0 +1,18 @@
+[
+  {
+    "brand": "Tesla",
+    "model": "Powerwall 2",
+    "nominal_kwh": 13.5,
+    "dod": 0.9,
+    "roundtrip_eff": 0.95,
+    "price_usd": 6000
+  },
+  {
+    "brand": "LG Chem",
+    "model": "RESU10H",
+    "nominal_kwh": 9.8,
+    "dod": 0.95,
+    "roundtrip_eff": 0.93,
+    "price_usd": 4500
+  }
+]

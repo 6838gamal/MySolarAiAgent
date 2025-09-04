@@ -1,0 +1,18 @@
+[
+  {
+    "brand": "Canadian Solar",
+    "model": "CS6K-300MS",
+    "watt_stc": 300,
+    "efficiency": 0.18,
+    "price_usd": 150,
+    "derate": 0.85
+  },
+  {
+    "brand": "JA Solar",
+    "model": "JAM60S20",
+    "watt_stc": 350,
+    "efficiency": 0.20,
+    "price_usd": 170,
+    "derate": 0.87
+  }
+]

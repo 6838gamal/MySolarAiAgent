@@ -1,0 +1,16 @@
+[
+  {
+    "brand": "SMA",
+    "model": "Sunny Boy 5.0",
+    "ac_kw": 5,
+    "efficiency": 0.97,
+    "price_usd": 800
+  },
+  {
+    "brand": "Huawei",
+    "model": "SUN2000-10KTL",
+    "ac_kw": 10,
+    "efficiency": 0.98,
+    "price_usd": 1200
+  }
+]
